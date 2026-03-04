@@ -1,11 +1,8 @@
-Communities like Stack Overflow provide valuable spaces to share knowledge, solve technical problems, and allow programmers to demonstrate their expertise across different topics. This take on Stack Overflow is job-oriented with online job boards and fairs. This would allow community members to optionally make their profiles, contributions, and metrics visible so recruiters on the platform can gain a better understanding of applicants’ skills. Users can choose to participate in the Q&A community, the job board, or both. A virtual job fair feature was incorporated, where recruiters and job seekers could interact in real time through live chat sessions, Q&A panels, and coding tournaments. The platform also lets users take more control of direct messages like deleting them, uploading files, and turning DMs on/off.
+Communities like Stack Overflow provide valuable spaces to share knowledge, solve technical problems, and allow programmers to demonstrate their expertise across different topics. This take on Stack Overflow is job-oriented with online job boards and fairs. This would allow community members to optionally make their profiles, contributions, and metrics visible so recruiters on the platform can gain a better understanding of applicants’ skills. Users can choose to participate in the Q&A community, the job board, or both. A virtual job fair feature was incorporated, where recruiters and job seekers could interact in real time through live chat sessions, Q&A panels, and coding tournaments. The platform also lets users take more control of direct messages like deleting them, uploading files, and turning DMs on/off. 
 
 ## Getting Started
 
 Run `npm install` in the root directory to install all dependencies for the `client`, `server`, and `shared` folders.
-
-> [!NOTE]
-> Refer to [IP1](https://neu-se.github.io/CS4530-Spring-2025/assignments/ip1) and [IP2](https://neu-se.github.io/CS4530-Spring-2025/assignments/ip2) for further instructions related to setting up MongoDB, setting environment variables, and running the client and server.
 
 ## Codebase Folder Structure
 
